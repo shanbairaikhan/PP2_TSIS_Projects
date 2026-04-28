@@ -1,0 +1,6 @@
+name,surname,email,birthday,group,phone,type
+John,Doe,john@gmail.com,1990-05-15,Friend,+77011234567,mobile
+Alice,Smith,alice@gmail.com,1995-03-20,Family,+77011111111,mobile
+Bob,Johnson,bob@yahoo.com,1988-07-12,Work,+77012222222,work
+Carol,White,carol@gmail.com,2000-11-05,Friend,+77013333333,home
+David,Brown,david@outlook.com,1985-01-15,Other,+77014444444,mobile

@@ -1,0 +1,131 @@
+[
+    {
+        "name": "Alice",
+        "surname": "Smith",
+        "email": "alice@gmail.com",
+        "birthday": "1990-05-03",
+        "group": "Friend",
+        "phones": [
+            {
+                "phone": "555-1001",
+                "type": "mobile"
+            },
+            {
+                "phone": "555-2221",
+                "type": "home"
+            }
+        ]
+    },
+    {
+        "name": "Bob",
+        "surname": "Brown",
+        "email": "bob@work.com",
+        "birthday": "1985-02-10",
+        "group": "Work",
+        "phones": [
+            {
+                "phone": "555-4321",
+                "type": "work"
+            }
+        ]
+    },
+    {
+        "name": "Charlie",
+        "surname": "Doe",
+        "email": null,
+        "birthday": "1999-12-01",
+        "group": "Family",
+        "phones": [
+            {
+                "phone": "555-9876",
+                "type": "home"
+            }
+        ]
+    },
+    {
+        "name": "Dana",
+        "surname": "White",
+        "email": "dana@personal.me",
+        "birthday": "1992-07-24",
+        "group": "Friend",
+        "phones": [
+            {
+                "phone": "555-6543",
+                "type": "mobile"
+            }
+        ]
+    },
+    {
+        "name": "Ethan",
+        "surname": "Hunt",
+        "email": "ethan@imf.com",
+        "birthday": "1983-09-12",
+        "group": "Work",
+        "phones": [
+            {
+                "phone": "555-1123",
+                "type": "work"
+            }
+        ]
+    },
+    {
+        "name": "Fiona",
+        "surname": "Clark",
+        "email": "fiona@mail.com",
+        "birthday": null,
+        "group": "Friend",
+        "phones": [
+            {
+                "phone": "555-7788",
+                "type": "mobile"
+            }
+        ]
+    },
+    {
+        "name": "George",
+        "surname": "Hill",
+        "email": "ghill@yahoo.com",
+        "birthday": "1975-11-02",
+        "group": "Family",
+        "phones": [
+            {
+                "phone": "555-9944",
+                "type": "home"
+            }
+        ]
+    },
+    {
+        "name": "Hannah",
+        "surname": "Lee",
+        "email": "hannah@studio.io",
+        "birthday": "1998-06-15",
+        "group": "Work",
+        "phones": [
+            {
+                "phone": "555-6611",
+                "type": "work"
+            }
+        ]
+    },
+    {
+        "name": "Ian",
+        "surname": "Wright",
+        "email": null,
+        "birthday": "1993-03-09",
+        "group": "Other",
+        "phones": []
+    },
+    {
+        "name": "Julia",
+        "surname": "Green",
+        "email": "julia.green@gmail.com",
+        "birthday": null,
+        "group": "Friend",
+        "phones": [
+            {
+                "phone": "555-1357",
+                "type": "mobile"
+            }
+        ]
+    }
+]
